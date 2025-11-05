@@ -1,0 +1,100 @@
+/* Fonts */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f9fafb;
+  color: #333;
+}
+
+/* Hero Section */
+.hero {
+  background: url('https://www.jharkhandtravel.com/wp-content/uploads/2024/12/Parasnath-Hill-Travel-Guide.png') no-repeat center center/cover;
+  height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.hero .overlay {
+  background: rgba(0,0,0,0.5);
+  padding: 40px;
+  text-align: center;
+  color: white;
+  border-radius: 10px;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  margin: 0;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-top: 10px;
+}
+
+/* Sections */
+section {
+  padding: 30px;
+  max-width: 800px;
+  margin: auto;
+}
+
+h2 {
+  font-family: 'Playfair Display', serif;
+  color: #2c6e49;
+  margin-bottom: 15px;
+}
+
+input, select, button, .book-btn {
+  padding: 12px;
+  margin-top: 10px;
+  width: 100%;
+  max-width: 400px;
+  display: block;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button, .book-btn {
+  background: linear-gradient(135deg, #2c6e49, #4caf50);
+  color: white;
+  border: none;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+button:hover, .book-btn:hover {
+  background: linear-gradient(135deg, #25603d, #3d9140);
+}
+
+#map {
+  height: 400px;
+  width: 100%;
+  margin-top: 20px;
+  border-radius: 10px;
+  border: 2px solid #ddd;
+}
+
+.fare, .drivers, .booking-form, .booking {
+  background: #fff;
+  border: 1px solid #eee;
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+footer {
+  background: #2c6e49;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
